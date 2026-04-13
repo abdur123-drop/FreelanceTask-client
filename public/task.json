@@ -1,0 +1,102 @@
+[
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56701",
+    "title": "Build a Responsive Company Website",
+    "category": "Web Development",
+    "deadline": "2026-05-01",
+    "description": "Create a modern, responsive website for a startup using React and Tailwind CSS.",
+    "budget": 1200,
+    "username": "dev_john",
+    "email": "john@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56702",
+    "title": "E-commerce Website Development",
+    "category": "Web Development",
+    "deadline": "2026-05-15",
+    "description": "Develop a full-featured e-commerce site with payment integration.",
+    "budget": 2000,
+    "username": "web_sarah",
+    "email": "sarah@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56703",
+    "title": "Logo & Brand Identity Design",
+    "category": "Designer",
+    "deadline": "2026-04-25",
+    "description": "Design a logo, color palette, and brand guidelines for a new brand.",
+    "budget": 500,
+    "username": "creative_anna",
+    "email": "anna@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56704",
+    "title": "Mobile App UI/UX Design",
+    "category": "Designer",
+    "deadline": "2026-05-05",
+    "description": "Design intuitive UI/UX for a fitness tracking mobile application.",
+    "budget": 900,
+    "username": "ui_mike",
+    "email": "mike@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56705",
+    "title": "SEO Blog Writing",
+    "category": "Writing",
+    "deadline": "2026-04-20",
+    "description": "Write 10 SEO-optimized articles for a tech blog.",
+    "budget": 400,
+    "username": "writer_lisa",
+    "email": "lisa@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56706",
+    "title": "Product Description Writing",
+    "category": "Writing",
+    "deadline": "2026-04-22",
+    "description": "Write engaging product descriptions for an online store.",
+    "budget": 250,
+    "username": "content_jake",
+    "email": "jake@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56707",
+    "title": "Social Media Marketing Campaign",
+    "category": "Marketing",
+    "deadline": "2026-05-10",
+    "description": "Plan and execute a marketing campaign on Facebook and Instagram.",
+    "budget": 800,
+    "username": "marketer_sara",
+    "email": "sara@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56708",
+    "title": "Email Marketing Setup",
+    "category": "Marketing",
+    "deadline": "2026-05-08",
+    "description": "Set up automated email campaigns using Mailchimp.",
+    "budget": 350,
+    "username": "email_pro",
+    "email": "pro@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56709",
+    "title": "Portfolio Website Design",
+    "category": "Designer",
+    "deadline": "2026-04-30",
+    "description": "Design a personal portfolio website for a freelancer.",
+    "budget": 600,
+    "username": "design_raj",
+    "email": "raj@example.com"
+  },
+  {
+    "_id": "6618f1a2c9a1b2d3e4f56710",
+    "title": "Landing Page Optimization",
+    "category": "Web Development",
+    "deadline": "2026-05-12",
+    "description": "Optimize landing page for better conversion and speed.",
+    "budget": 700,
+    "username": "dev_ali",
+    "email": "ali@example.com"
+  }
+]

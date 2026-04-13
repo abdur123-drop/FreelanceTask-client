@@ -1,0 +1,7 @@
+a.active{
+    text-decoration: underline;
+    text-decoration-color: #1b11a7;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 6px;
+    color: #1b11a7;
+}
